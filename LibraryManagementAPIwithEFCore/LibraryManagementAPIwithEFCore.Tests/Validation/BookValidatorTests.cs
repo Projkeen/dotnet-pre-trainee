@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace LibraryManagementAPIwithEFCore.Tests
+namespace LibraryManagementAPIwithEFCore.Tests.Validation
 {
     public class BookValidatorTests
     {      

@@ -61,7 +61,7 @@ Open folder in console
 
 
 
-Eenter "dotnet restore"
+Enter "dotnet restore"
 
 
 
@@ -174,6 +174,82 @@ books = books.Where(b => b.Title.Contains(searchByTitle));
 
 
 Data is now stored in the database and survive after application restarts. No "List<T>" storage anymore, the database is the single source of data.
+
+
+
+
+
+## \# Testing
+
+
+
+
+
+## \## About
+
+
+
+Tests are built using the xUnit framework for .NET. Used Arrange-Act-Assert pattern. All tests keep data in memory. Tested input validations for entities and business rules.
+
+
+
+
+
+## \## Running Tests
+
+
+
+1. Clone the repository:
+
+
+
+git clone https://github.com/Projkeen/dotnet-pre-trainee.git
+
+
+
+2\. Open folder with project "LibraryManagementAPIwithEFCore";
+
+3\. Open .sln file in IDE;
+
+4\. Go to root in the console:
+
+
+
+cd \\dotnet-pre-trainee\\LibraryManagementAPIwithEFCore\\LibraryManagementAPIwithEFCore.Tests
+
+
+
+5\. Enter:
+
+
+
+dotnet test
+
+
+
+6\. You can also run this command from Visual Studio Test Explorer.
+
+
+
+
+
+## \## What Is Tested
+
+
+
+* Book validation: valid and invalid titles and published years, boundary values;
+* Author validation: valid and invalid names and dates of birth, empty or whitespace text;
+* Relationship business rules: 
+
+&#x20; book cannot be created for an author that does not exist / book is created when its author exists; 
+
+&#x20; author that still has Books cannot be deleted / author without Books can be deleted;
+
+&#x20; author cannot be deleted if this author not existing.
+
+
+
+
 
 
 

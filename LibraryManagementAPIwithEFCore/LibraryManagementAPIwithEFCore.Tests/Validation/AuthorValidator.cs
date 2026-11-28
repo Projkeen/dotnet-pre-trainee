@@ -1,4 +1,4 @@
-﻿namespace LibraryManagementAPIwithEFCore.Tests
+﻿namespace LibraryManagementAPIwithEFCore.Tests.Validation
 {
     public class AuthorValidator
     {
